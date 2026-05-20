@@ -40,7 +40,7 @@ Control de Versiones & CI/CD: Git, GitHub, GitLab.
 Uso avanzado de herramientas de nueva generación para acelerar el desarrollo y auditoría de código como Cursor y modelos de lenguaje de última frontera (Gemini Antigravity), optimizando la refactorización y detección de bugs en tiempo récord.
 
 
-## Projectos colaboratiso
+## Projectos colaborativos
 
 ### PyMAIS
 Sistema web elaborada con Laravel (PHP) para cursos en empresas PyME, funcionando como sistema de capacitacion bajo suscripciones para diferentes clientes impactando favorablemente en crecimiento, impulso y oportunidades reales en México y Estados unidos.
