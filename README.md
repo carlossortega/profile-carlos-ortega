@@ -7,8 +7,14 @@ A lo largo de mi trayectoria, he liderado la integración de servicios de tercer
 Me apasiona la eficiencia técnica y la resolución de retos complejos en el desarrollo de software. Constantemente exploro nuevas tecnologías para mantenerme a la vanguardia de las mejores prácticas de la industria y aportar valor real en cada línea de código. Abierto a nuevos retos y proyectos de alta escalabilidad.
 
 
-### 🛠️ Stack Tecnológico & Skills
-Lenguajes de Programación & Frameworks Core
+## 🛠️ Stack Tecnológico & Skills
+
+### Arquitectura Frontend & Diseño UX/UI Responsivo
+Diseño de Experiencia (UX/UI): Creación de interfaces centradas en el usuario, optimización de flujos de navegación (user journeys), prototipado y consistencia visual en entornos multi-dispositivo.
+Layouts Adaptativos: Dominio de maquetación avanzada e interactiva para pantallas de escritorio (Web), Tablets y Mobile, asegurando una experiencia de usuario fluida sin importar la resolución.
+Modernización Web: Rediseño estético y técnico de portales web deficientes, migrando código plano a arquitecturas modernas basadas en componentes reutilizables y optimizados para SEO y velocidad de carga.
+
+### Lenguajes de Programación & Frameworks Core
 Backend: Java (Spring Boot, Spring Security, Spring Cloud, Apache Fineract).
 Frontend & Scripts: JavaScript (ES6+), TypeScript, Node.js, Angular (Lazy loading, DI), React.
 Motores de Reportes: JasperReports (Optimización de procesamiento de reportes a gran escala).
