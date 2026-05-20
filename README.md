@@ -38,3 +38,28 @@ Control de Versiones & CI/CD: Git, GitHub, GitLab.
 
 ### IA-Driven Development: 
 Uso avanzado de herramientas de nueva generación para acelerar el desarrollo y auditoría de código como Cursor y modelos de lenguaje de última frontera (Gemini Antigravity), optimizando la refactorización y detección de bugs en tiempo récord.
+
+
+## Projectos colaboratiso
+
+### PyMAIS
+Sistema web elaborada con Laravel (PHP) para cursos en empresas PyME, funcionando como sistema de capacitacion bajo suscripciones para diferentes clientes impactando favorablemente en crecimiento, impulso y oportunidades reales en México y Estados unidos.
+*Requerimientos*
+- Nuevo diseño modernizado, para atracción de clientes potenciales, detallando los programas, nuestra historia y sobre todo aliados para ganar confianza
+- Nuevas funcionalidades en la parte del panel administrativo, modificando secciones de cursos especificos y parametros de configuracion en membresias.
+- Ajuste en arquitectura aplicativa para un mejor control de una organizacion implementando un dashboard que concentre la informacion general del seguimiento en programas de sus empleados.
+
+### Superette
+Sistema web enfocado en la venta de productos para tiendas locales ubicadas en la Ciudad de Juarez principalmente, diseñando una landing page simple pero llena de atracción destacando los servicios principales que la comunidad busca como necesidad.
+*Requerimientos*
+- Creacion de carrito para productos de piezas, paquetes, y pesos adaptandolo a lo que el cliente simplemente desee comprar, idealmente mezclando los 3 tipos de productos en una sola compra.
+- Integracion con Rappi y escaneers para detectar los codigos de barras de los productos
+- Manejo de ubicacion en tiempo real para poder detectar la tienda mas cercana a la que el cliente pueda acudir o realizar su pedido
+- Base de datos en la nube (Firebase) idealmente para una procesamiento y consultas masivas mas rapido y optimizado reduciendo tiempos de operacion
+
+### Crediviva
+Sistema bancario creado a apartir de un OpenSource (Mifos X), funcionando como una FinTech que otorga creditos y cuantas de guardado en el país de Panama.
+*Requerimientos*
+- Nueva funcionalidad para deteccion oportuna de creditos morosos que se atrasan con sus cuotas y aplicarle una penalidad conforme a las reglas de negocio de la FinTech
+- Creacion de cuentas NPL para asientos contables que no generan intereses al activar dicho estatus
+- Optimizacion en consultas masivas a bases de datos implementando store procedures y functions para un busqueda mas completa y detallada en cuestion al cliente y sus creditos
